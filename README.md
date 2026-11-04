@@ -18,7 +18,7 @@
 
 # 🚀 Projeto (API)
 
-Projeto pedagógico alicerçado na Metodologia API para ensino-aprendizado focado no desenvolvimento de competências e fundamentado nos pilares de aprendizado com problemas reais (RPBL), validação externa e mentalidade ágil.
+ Aprendizagem E Projetos Integrados, na Metodologia API para ensino-aprendizado focado no desenvolvimento de competências e fundamentado nos pilares de aprendizado com problemas reais (RPBL), validação externa e mentalidade ágil.
 
 O projeto utiliza estratégias para entender o problema, conceber uma solução viável, desenvolver e implementar o MVP, seguido de sua operação (CDIO).
 
@@ -131,11 +131,11 @@ A Sprint 2 tem como foco aprimorar o dashboard e ampliar as possibilidades de an
 
 | Atividade | Descrição | Status |
 |---|---|---|
-| 🔎 Filtros interativos | Implementar filtros por ano, região, tipo de veículo e gravidade, conforme a disponibilidade dos dados. | Em andamento |
-| 📊 Comparação PRF × DATASUS | Desenvolver visualizações para analisar os registros da PRF e os óbitos por acidentes de transporte do DATASUS. | Em andamento |
-| 🧪 Validação das fontes | Verificar a consistência dos dados e documentar diferenças de abrangência e metodologia. | Em andamento |
-| 🎥 Vídeo de apresentação | Apresentar o problema, a necessidade do parceiro e a proposta de solução do Pathlog. | Em andamento |
-| 📝 Documentação no GitHub | Registrar as alterações, as funcionalidades desenvolvidas e os resultados da Sprint. | Em andamento |
+| 🔎 Filtros interativos | Implementar filtros por ano, região, tipo de veículo e gravidade, conforme a disponibilidade dos dados. | Concluído ✅|
+| 📊 Comparação PRF × DATASUS | Desenvolver visualizações para analisar os registros da PRF e os óbitos por acidentes de transporte do DATASUS. | Concluído ✅ |
+| 🧪 Validação das fontes | Verificar a consistência dos dados e documentar diferenças de abrangência e metodologia. |concluído ✅ |
+| 🎥 Vídeo de apresentação | Apresentar o problema, a necessidade do parceiro e a proposta de solução do Pathlog. | concluído ✅ |
+| 📝 Documentação no GitHub | Registrar as alterações, as funcionalidades desenvolvidas e os resultados da Sprint. | Concluido ✅ |
 
 ## 🔎 Filtros Interativos
 
@@ -143,11 +143,11 @@ A implementação dos filtros deverá permitir que o usuário explore os dados d
 
 **Critérios previstos:**
 
-- [ ] Selecionar o ano analisado.
-- [ ] Filtrar os dados por região e unidade federativa, quando aplicável.
-- [ ] Selecionar o tipo de veículo.
-- [ ] Filtrar por gravidade, conforme os campos disponíveis.
-- [ ] Atualizar gráficos e indicadores de acordo com as seleções realizadas.
+- [✅ ] Selecionar o ano analisado.
+- [✅] Filtrar os dados por região e unidade federativa, quando aplicável.
+- [✅ ] Selecionar o tipo de veículo.
+- [✅ ] Filtrar por gravidade, conforme os campos disponíveis.
+- [✅ ] Atualizar gráficos e indicadores de acordo com as seleções realizadas.
 
 ## 📊 Comparação entre PRF e DATASUS
 
@@ -155,11 +155,11 @@ A comparação busca ampliar a análise da mortalidade no trânsito por meio de 
 
 **Critérios previstos:**
 
-- [ ] Organizar os dados por ano e unidade federativa.
-- [ ] Apresentar visualizações comparativas.
-- [ ] Identificar as diferenças entre as fontes.
-- [ ] Informar a origem dos dados utilizados.
-- [ ] Documentar as limitações da comparação.
+- [✅ ] Organizar os dados por ano e unidade federativa.
+- [✅ ] Apresentar visualizações comparativas.
+- [✅ ] Identificar as diferenças entre as fontes.
+- [✅ ] Informar a origem dos dados utilizados.
+- [✅ ] Documentar as limitações da comparação.
 
 > ⚠️ **Importante:** os dados da PRF se referem a acidentes registrados em rodovias federais, enquanto o DATASUS contempla óbitos por acidentes de transporte registrados no sistema de saúde. As duas bases possuem abrangências diferentes e não devem ser tratadas como medidas diretamente equivalentes.
 
@@ -167,11 +167,11 @@ A comparação busca ampliar a análise da mortalidade no trânsito por meio de 
 
 A produção do vídeo deverá apresentar:
 
-- [ ] O problema dos acidentes envolvendo veículos pesados.
-- [ ] A necessidade identificada pelo parceiro.
-- [ ] Os objetivos do Pathlog.
-- [ ] A solução proposta pelo projeto.
-- [ ] A contribuição esperada do dashboard.
+- [✅ ] O problema dos acidentes envolvendo veículos pesados.
+- [✅ ] A necessidade identificada pelo parceiro.
+- [✅ ] Os objetivos do Pathlog.
+- [✅ ] A solução proposta pelo projeto.
+- [✅ ] A contribuição esperada do dashboard.
 
 ---
 
