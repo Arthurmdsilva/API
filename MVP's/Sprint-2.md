@@ -1,190 +1,205 @@
-# 📌 MVP - Pathlog | Sprint 2
+# MVP - PATHLOG
 
-> **Projeto:** Análise de Acidentes com Veículos Pesados nas Estradas Brasileiras  
-> **Equipe:** Pathlog  
-> **Ano:** 2026
+## Objetivo do Projeto
 
----
+Desenvolver uma solução de análise da segurança viária no Brasil, com foco em acidentes envolvendo veículos pesados, utilizando os dados tratados e validados na Sprint 1 para construir um modelo de dados integrado no Power BI.
 
-## 📑 Índice
+Nesta Sprint, o foco foi transformar as bases preparadas na etapa anterior em uma estrutura adequada para análise, estabelecendo relacionamentos entre as tabelas e iniciando a construção dos indicadores, gráficos, filtros e visualizações que compõem o dashboard do PATHLOG.
 
-- [🎯 Objetivo do MVP](#-objetivo-do-mvp)
-- [💡 Descrição da Solução](#-descrição-da-solução)
-- [👥 Personas](#-personas)
-- [📋 Histórias de Usuário](#-histórias-de-usuário)
-- [🛠️ Funcionalidades da Sprint 2](#️-funcionalidades-da-sprint-2)
-- [✅ Critérios de Aceitação](#-critérios-de-aceitação)
-- [📊 Dados e Indicadores](#-dados-e-indicadores)
-- [📦 Entregas da Sprint 2](#-entregas-da-sprint-2)
-- [🔄 Relação com as Sprints](#-relação-com-as-sprints)
-- [📍 Situação Atual](#-situação-atual)
+## Qual problema resolve?
 
----
+A Sprint 2 resolve a dificuldade de utilizar diferentes bases de dados de forma integrada para realizar análises de segurança viária.
 
-## 🎯 Objetivo do MVP
+Mesmo após o tratamento dos dados, as informações precisam ser organizadas em um modelo que permita cruzamentos entre acidentes, pessoas, veículos, frota, população e mortes.
 
-A Sprint 2 tem como objetivo evoluir o MVP do Pathlog, ampliando as possibilidades de análise dos acidentes envolvendo veículos pesados nas rodovias brasileiras.
+A modelagem no Power BI permite relacionar essas informações e criar indicadores que podem ser analisados de forma integrada e interativa.
 
-Nesta etapa, o foco está na implementação de filtros interativos no Power BI, na comparação entre os dados da Polícia Rodoviária Federal (PRF) e do DATASUS e na apresentação do problema que motivou o desenvolvimento do projeto.
+## Qual hipótese será validada?
 
-A proposta é tornar a análise mais dinâmica, facilitando a identificação de padrões e diferenças entre regiões e períodos.
+A utilização de um modelo de dados estruturado e de relacionamentos adequados entre as tabelas permitirá realizar análises mais completas e consistentes sobre a segurança viária.
 
----
+A hipótese é que a organização das bases tratadas em um modelo dimensional no Power BI possibilite cruzar diferentes informações e gerar indicadores de forma mais eficiente.
 
-## 💡 Descrição da Solução
+## Qual valor será entregue ao usuário final?
 
-O Pathlog utiliza dados públicos para desenvolver um dashboard interativo capaz de apresentar informações sobre acidentes, mortes, população e frota de veículos.
+A Sprint 2 entrega a estrutura inicial do ambiente de análise no Power BI.
 
-Na Sprint 2, a solução será aprimorada por meio de três frentes principais:
+O usuário passa a ter acesso a indicadores e visualizações baseados nas bases tratadas, além de filtros que permitem consultar diferentes períodos, estados e características dos acidentes.
 
-- **🔎 Filtros interativos:** permitir que o usuário selecione períodos, regiões e categorias de veículos para explorar os dados.
-- **📈 Comparação entre fontes:** apresentar informações da PRF e do DATASUS, considerando suas diferenças de abrangência e metodologia.
-- **🎥 Apresentação do problema:** produzir um vídeo que explique a necessidade identificada, os objetivos do projeto e a solução proposta.
+Essa estrutura serve como base para as análises mais específicas e para o refinamento do dashboard realizado na Sprint 3.
 
----
+## Descrição da Solução
 
-## 👥 Personas
+A solução da Sprint 2 consiste na criação e estruturação do modelo de dados do PATHLOG no Power BI.
 
-| Persona | Necessidade | Benefício do MVP |
-|---|---|---|
-| 📊 Analista de dados | Investigar padrões e comparar indicadores. | Visualizar os dados com filtros e gráficos interativos. |
-| 🚛 Profissional ligado ao transporte rodoviário | Compreender melhor o cenário dos acidentes envolvendo veículos pesados. | Identificar informações relevantes sobre acidentes e mortalidade. |
-| 🏢 Parceiro do projeto | Compreender o problema e acompanhar a proposta de solução. | Consultar os resultados e entender a finalidade do dashboard. |
+As bases tratadas na Sprint 1 foram importadas para o ambiente de BI e organizadas de forma a permitir o relacionamento entre as diferentes informações utilizadas no projeto.
 
----
+### Atividades principais realizadas:
 
-## 📋 Histórias de Usuário
+- Importação das bases tratadas para o Power BI;
+- Estruturação do modelo de dados;
+- Criação dos relacionamentos entre as tabelas;
+- Organização das tabelas de fatos e dimensões;
+- Definição dos campos utilizados nos indicadores;
+- Criação de medidas em DAX;
+- Criação dos primeiros cartões de indicadores;
+- Criação de gráficos para análise dos acidentes;
+- Criação de filtros e segmentadores;
+- Organização das páginas do dashboard;
+- Configuração das informações utilizadas nas análises geográficas;
+- Validação dos relacionamentos;
+- Conferência dos valores apresentados pelos indicadores;
+- Ajustes na estrutura do modelo conforme os resultados das validações.
 
-| ID | Prioridade | História de Usuário | Estimativa | Sprint |
-|---|---|---|---:|---:|
-| US4 | 🔴 Alta | Como usuário, quero filtrar os dados por ano, região, tipo de veículo e gravidade, para realizar análises específicas. | 8 | 2 |
-| US5 | 🔴 Alta | Como analista, quero comparar os dados da PRF com os óbitos registrados pelo DATASUS, para compreender as diferenças entre as fontes. | 8 | 2 |
-| US12 | 🔴 Alta | Como parceiro do projeto, quero assistir a uma apresentação do problema e da necessidade identificada, para compreender a relevância da solução proposta. | 3 | 2 |
+### Estrutura de dados utilizada
 
----
+O modelo foi organizado para permitir o cruzamento de informações relacionadas a:
 
-## 🛠️ Funcionalidades da Sprint 2
+- Acidentes;
+- Pessoas;
+- Veículos;
+- Causas e características dos sinistros;
+- Frota;
+- População;
+- Mortes;
+- Estados;
+- Municípios;
+- Regiões;
+- Tempo.
 
-### 🔎 1. Filtros Interativos
+## Limitações conhecidas
 
-Implementar filtros no dashboard para facilitar a consulta e a exploração dos dados.
+- O funcionamento dos indicadores depende da qualidade das bases tratadas na Sprint 1;
+- As diferentes fontes possuem metodologias e períodos de cobertura distintos;
+- Nem todas as tabelas possuem o mesmo nível de detalhamento;
+- Alguns indicadores dependem de relacionamentos específicos entre as tabelas;
+- A existência de dados geográficos varia conforme o período e a fonte;
+- Os valores apresentados no Power BI precisam ser validados antes de serem utilizados como resultado final.
 
-**Funcionalidades previstas:**
+## Escopo do MVP
 
-- Seleção do ano.
-- Filtragem por região e unidade federativa.
-- Seleção do tipo de veículo.
-- Filtragem por gravidade, conforme a disponibilidade dos dados.
-- Atualização dos gráficos e indicadores de acordo com as seleções realizadas.
+Na Sprint 2, o escopo foi concentrado na criação da estrutura de BI necessária para transformar os dados tratados em informações analisáveis.
 
-### 📈 2. Comparação PRF × DATASUS
+### Entregas principais:
 
-Desenvolver visualizações que permitam analisar os dados provenientes das duas fontes.
+- Importação das bases para o Power BI;
+- Criação do modelo de dados;
+- Criação dos relacionamentos entre tabelas;
+- Organização das tabelas;
+- Criação das medidas DAX;
+- Criação dos primeiros indicadores;
+- Criação dos primeiros gráficos;
+- Criação de filtros e segmentadores;
+- Estruturação das páginas do dashboard;
+- Preparação dos dados para as análises geográficas;
+- Validação inicial dos resultados.
 
-**Funcionalidades previstas:**
+## User Stories — Sprint 2
 
-- Comparação dos registros por ano e unidade federativa.
-- Visualização dos acidentes e das mortes registrados pela PRF.
-- Apresentação dos óbitos por acidentes de transporte registrados pelo DATASUS.
-- Identificação das diferenças entre as fontes.
-- Documentação das limitações da comparação.
-
-> ⚠️ **Atenção:** os dados da PRF e do DATASUS não representam necessariamente o mesmo conjunto de ocorrências. A PRF registra acidentes em rodovias federais, enquanto o DATASUS abrange óbitos por acidentes de transporte registrados no sistema de saúde. Por isso, os valores devem ser interpretados de acordo com a abrangência de cada base.
-
-### 🎥 3. Vídeo de Apresentação
-
-Produzir um vídeo explicando o problema abordado pelo Pathlog e a necessidade que motivou o desenvolvimento do MVP.
-
-**O vídeo deverá apresentar:**
-
-- O problema dos acidentes envolvendo veículos pesados.
-- A necessidade identificada pelo parceiro.
-- Os objetivos do projeto.
-- A proposta de solução.
-- A contribuição esperada do dashboard.
-
----
-
-## ✅ Critérios de Aceitação
-
-### US4 — Filtros Interativos
-
-- [ ] Os filtros devem permitir selecionar os critérios disponíveis.
-- [ ] Os gráficos e indicadores devem responder às seleções.
-- [ ] As informações devem permanecer consistentes durante a filtragem.
-- [ ] A navegação deve permitir explorar os dados de maneira simples.
-
-### US5 — Comparação PRF × DATASUS
-
-- [ ] Os dados devem estar organizados para permitir a comparação por ano e unidade federativa.
-- [ ] As visualizações devem identificar claramente a fonte de cada indicador.
-- [ ] As diferenças metodológicas devem ser documentadas.
-- [ ] A análise não deve tratar os indicadores como medidas diretamente equivalentes.
-- [ ] Os resultados devem ser coerentes com as bases utilizadas.
-
-### US12 — Vídeo de Apresentação
-
-- [ ] O vídeo deve explicar o problema abordado.
-- [ ] A necessidade do parceiro deve ser apresentada com clareza.
-- [ ] Os objetivos e a proposta do Pathlog devem estar presentes.
-- [ ] O conteúdo deve ser coerente com o desenvolvimento do projeto.
-
----
-
-## 📊 Dados e Indicadores
-
-A Sprint 2 dará continuidade à utilização das bases públicas organizadas durante a Sprint 1.
-
-| Fonte | Dados utilizados | Finalidade |
-|---|---|---|
-| 🚔 PRF/DATATRAN | Acidentes e mortes em rodovias federais. | Analisar os registros de acidentes rodoviários. |
-| 🏥 DATASUS | Óbitos por acidentes de transporte. | Ampliar a análise da mortalidade no trânsito. |
-| 👥 IBGE | População por unidade federativa e ano. | Contextualizar os indicadores populacionais. |
-| 🚗 SENATRAN | Frota de veículos por unidade federativa e ano. | Relacionar os acidentes à dimensão da frota. |
-
-**Indicadores considerados:**
-
-- Número de acidentes registrados pela PRF.
-- Número de mortes registradas pela PRF.
-- Número de óbitos por acidentes de transporte registrados pelo DATASUS.
-- Mortes por 100 mil habitantes.
-- Acidentes por 10 mil veículos.
-
-> ℹ️ Os indicadores devem manter suas respectivas fontes e definições. Diferenças de período, abrangência e metodologia precisam ser consideradas na interpretação dos resultados.
-
----
-
-## 📦 Entregas da Sprint 2
-
-| Entrega | Descrição | Status |
-|---|---|---|
-| 🔎 Filtros do dashboard | Implementação de filtros interativos para explorar os dados. | Em andamento |
-| 📈 Comparação PRF × DATASUS | Desenvolvimento de visualizações comparativas e análise das diferenças entre as fontes. | Em andamento |
-| 🎥 Vídeo de apresentação | Produção de material audiovisual sobre o problema e a necessidade do parceiro. | Em andamento |
-| 📝 Documentação | Registro das alterações, funcionalidades e resultados no GitHub. | Em andamento |
-
----
-
-## 🔄 Relação com as Sprints
-
-| Sprint | Objetivo principal | Status |
-|---|---|---|
-| Sprint 1 | Estruturar os dados e desenvolver a primeira versão do dashboard. | Concluída / em finalização |
-| Sprint 2 | Implementar filtros, comparar PRF e DATASUS e apresentar o problema do projeto. | Em andamento |
-| Sprint 3 | Aprimorar a interface, desenvolver análises temporais e preparar a entrega final do MVP. | Não iniciado |
-
----
-
-## 📍 Situação Atual
-
-A Sprint 2 representa a evolução do dashboard desenvolvido na etapa anterior. O foco é ampliar a interação do usuário com os dados, desenvolver a comparação entre as fontes e apresentar de maneira clara o problema que o projeto busca abordar.
-
-As entregas desta etapa servirão de base para a Sprint 3, na qual serão realizados os aprimoramentos finais da interface, das análises e da documentação.
-
----
-
-**🚛 PATHLOG — Análise de Acidentes com Veículos Pesados nas Estradas Brasileiras**
-
-*Dados para compreender os acidentes. Informação para apoiar a segurança viária.*
-
-**Ano:** 2026
+| Rank | Prioridade | User Story | Estimativa | Sprint |
+|---:|---|---|---:|---:|
+| 7 | Alta | Como projetista de BI, quero criar a estrutura de relacionamento entre as tabelas no Power BI, para que os relatórios permitam análises integradas. | 8 | 2 |
+| 8 | Alta | Como gestor público, quero ter uma visão geral dos indicadores de segurança viária, para compreender rapidamente o cenário analisado. | 8 | 2 |
+| 9 | Alta | Como responsável pela fiscalização, quero visualizar os dados através de um mapa interativo, para identificar geograficamente as regiões com maior número de acidentes. | 8 | 2 |
+| 10 | Alta | Como gestor, quero acessar um ranking dos estados com maiores indicadores de segurança viária, para comparar os diferentes cenários. | 5 | 2 |
+| 11 | Alta | Como usuário, quero aplicar filtros por estado, região e ano, para consultar a situação da segurança viária em diferentes períodos e locais. | 5 | 2 |
+| 12 | Média | Como gestor estadual, quero comparar os indicadores do meu estado com outros estados e com o cenário nacional, para compreender seu desempenho relativo. | 5 | 2 |
+
+## Entregas da Sprint 2
+
+| Entrega | Status |
+|---|---|
+| Importação das bases tratadas para o Power BI | Concluído |
+| Estruturação do modelo de dados | Concluído |
+| Criação dos relacionamentos entre as tabelas | Concluído |
+| Organização das tabelas | Concluído |
+| Criação das medidas DAX | Concluído |
+| Criação dos cartões de indicadores | Concluído |
+| Criação dos gráficos iniciais | Concluído |
+| Criação dos filtros e segmentadores | Concluído |
+| Estruturação das páginas do dashboard | Concluído |
+| Preparação das informações geográficas | Concluído |
+| Validação dos relacionamentos | Concluído |
+| Conferência dos indicadores | Concluído |
+
+## Critérios de Aceitação
+
+- As bases tratadas devem ser carregadas corretamente no Power BI;
+- As tabelas devem possuir relacionamentos adequados;
+- Os relacionamentos não devem gerar duplicidades ou resultados incorretos;
+- As medidas DAX devem apresentar valores coerentes com as bases utilizadas;
+- Os indicadores devem responder corretamente aos filtros;
+- Os gráficos devem utilizar os campos e medidas corretos;
+- Os filtros por ano, estado e região devem funcionar;
+- O modelo deve permitir o cruzamento entre as diferentes fontes de dados;
+- As informações geográficas devem estar disponíveis para utilização nas análises;
+- Os resultados apresentados no Power BI devem passar por validação.
+
+## Métricas de Validação
+
+### Modelo de dados
+
+Foram realizadas verificações sobre:
+
+- Relacionamentos entre as tabelas;
+- Cardinalidade dos relacionamentos;
+- Campos utilizados como chaves;
+- Funcionamento dos filtros;
+- Integridade das relações entre dimensões e fatos.
+
+### Indicadores
+
+Os indicadores foram conferidos utilizando os dados tratados na Sprint 1, verificando se os valores apresentados no Power BI correspondiam aos resultados esperados.
+
+Foram realizadas validações dos:
+
+- Totais de acidentes;
+- Totais de pessoas;
+- Totais de veículos;
+- Indicadores relacionados à frota;
+- Indicadores relacionados à população;
+- Indicadores de mortes;
+- Indicadores por estado;
+- Indicadores por período.
+
+### Validação da interação
+
+Também foram realizados testes para verificar se:
+
+- Os filtros alteravam corretamente os visuais;
+- Os gráficos respondiam às segmentações;
+- Os cartões apresentavam os valores correspondentes ao contexto selecionado;
+- Os relacionamentos funcionavam corretamente entre as páginas e visuais.
+
+## Resultado da Sprint
+
+Ao final da Sprint 2, o PATHLOG passou a possuir uma estrutura funcional de análise no Power BI.
+
+As bases tratadas anteriormente foram integradas ao modelo de BI e utilizadas para criar os primeiros indicadores, gráficos, filtros e elementos de visualização.
+
+Essa estrutura serviu como base para o desenvolvimento e refinamento das análises específicas de acidentes envolvendo veículos pesados e dos mapas realizados na Sprint 3.
+
+## Próximos Passos
+
+- Refinar os indicadores do dashboard;
+- Aprofundar a análise de acidentes envolvendo veículos pesados;
+- Desenvolver e revisar o mapa de concentração de sinistros;
+- Criar análises específicas por tipo de veículo;
+- Aperfeiçoar os filtros e segmentadores;
+- Validar os resultados finais;
+- Revisar a navegação entre as páginas;
+- Finalizar a documentação do modelo e das medidas;
+- Preparar a versão final do dashboard.
+
+## Anexos / Evidências
+
+As evidências da Sprint 2 incluem:
+
+- Modelo de dados do Power BI;
+- Relacionamentos entre as tabelas;
+- Medidas DAX desenvolvidas;
+- Capturas das páginas do dashboard;
+- Indicadores e gráficos criados;
+- Filtros e segmentadores;
+- Registros de validação dos indicadores;
+- Bases utilizadas no Power BI.
