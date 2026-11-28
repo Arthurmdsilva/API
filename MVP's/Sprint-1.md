@@ -1,105 +1,206 @@
-# 📌 MVP - [Pathlog]
+# MVP - PATHLOG
 
-## 🎯 Objetivo do MVP
+## Objetivo do Projeto
 
-Descrever de forma clara qual é o propósito do MVP:
+Desenvolver uma solução de análise da segurança viária no Brasil, utilizando dados oficiais de acidentes, pessoas, veículos, frota, população e mortes, com foco na identificação e análise de acidentes envolvendo veículos pesados.
 
-**Qual problema resolve?**  
-Existem muitos dados sobre acidentes envolvendo veículos pesados, mas essas informações estão espalhadas em diferentes fontes oficiais (PRF, DATASUS, IBGE e SENATRAN) e são difíceis de analisar em conjunto, pois não passam por tratamento, padronização e integração.
+O projeto tem como objetivo integrar e organizar diferentes fontes de dados, permitindo a criação de indicadores e análises que auxiliem na compreensão dos acidentes de trânsito e de seus impactos.
 
-**Qual hipótese será validada?**  
-Se os dados de sinistralidade forem coletados, organizados, tratados e apresentados em uma ferramenta de Business Intelligence, então será possível identificar regiões de maior risco e apoiar decisões para melhorar a segurança nas estradas com foco em veículos pesados.
+Nesta primeira Sprint, o foco foi a coleta, organização, tratamento, padronização e validação inicial dos dados que seriam utilizados nas etapas seguintes do projeto.
 
-**Qual valor será entregue ao usuário final?**  
-Uma ferramenta que transforma dados dispersos e difíceis de interpretar em informações visuais e fáceis de entender, permitindo ao ONSV (Observatório Nacional de Segurança Viária) identificar regiões de maior risco e apoiar decisões de segurança viária com foco em veículos pesados.
+## Qual problema resolve?
 
----
+O projeto busca resolver a dificuldade de trabalhar com diferentes bases de dados de segurança viária que possuem estruturas, formatos, categorias e níveis de qualidade diferentes.
 
-## 📝 Descrição da Solução
+Sem um processo de tratamento e padronização, inconsistências, valores nulos, categorias divergentes e problemas de identificação podem comprometer os indicadores e as análises realizadas posteriormente.
 
-Breve explicação do que será desenvolvido e entregue nesta etapa.
+A Sprint 1 teve como foco preparar essas informações para que pudessem ser utilizadas de forma confiável nas etapas de integração e visualização.
 
-Nesta primeira versão (Sprint 1), a ferramenta permite analisar os indicadores de sinistralidade no trânsito com foco em veículos pesados, apresentando métricas nacionais e por estado, como mortalidade, severidade dos sinistros, frota e população.
+## Qual hipótese será validada?
 
-Foi construída uma base consolidada a partir de quatro fontes oficiais:
-- **PRF/DATATRAN** (acidentes rodoviários 2015–2025)
-- **DATASUS** (óbitos)
-- **IBGE** (população)
-- **SENATRAN** (frota veicular)
+A utilização de procedimentos de limpeza, padronização, validação e organização dos dados permitirá criar uma base mais confiável para as análises de segurança viária.
 
-Os dados foram padronizados, validados, integrados pela chave UF × ano (matriz 27 UFs × 11 anos) e utilizados para o cálculo de indicadores (incluindo taxas por 100 mil habitantes e por 10 mil/100 mil veículos). O resultado foi disponibilizado em um dashboard Power BI com visualização nacional e estadual.
+A hipótese é que, antes da criação dos indicadores e dashboards, a identificação e correção dos principais problemas das bases reduzam inconsistências e possibilitem uma integração mais adequada entre diferentes fontes oficiais.
 
-**Limitações conhecidas:** nesta primeira versão (Sprint 1), a ferramenta ainda não conta com os filtros interativos por tipo de veículo, região, ano e gravidade do sinistro (previstos para a Sprint 2), nem com o cruzamento visual de dados de saúde (DATASUS) e transporte (PRF) no dashboard (previsto para as Sprints 2 e 3). A evolução temporal refinada dos indicadores, a análise de pontos de descanso, a interface polida, a responsividade e os entregáveis de documentação/vídeos também ficam para as Sprints 2 e 3.
+## Qual valor será entregue ao usuário final?
 
-**Escopo reduzido:** (somente o essencial para validar a ideia) a Sprint 1 concentra-se nas três user stories de prioridade Alta — Visualização Nacional, Visualização Estadual e Base consolidada com Indicadores-Chave (mortalidade por 100 mil habitantes e sinistros por 10 mil/100 mil veículos) — que formam a base de dados e visualização sobre a qual os filtros e cruzamentos das próximas sprints serão construídos.
+A Sprint 1 entrega uma base de dados organizada e preparada para as próximas etapas do projeto.
 
----
+Os dados passam a possuir maior padronização e controle sobre sua qualidade, facilitando a integração entre as diferentes fontes e permitindo que os indicadores desenvolvidos posteriormente sejam baseados em informações previamente verificadas.
 
-## 👥 Personas / Usuários-Alvo
+## Descrição da Solução
 
-O analista do ONSV (Observatório Nacional de Segurança Viária) necessita de uma ferramenta que colete, organize e apresente os dados de sinistralidade no trânsito envolvendo veículos pesados, para identificar regiões de maior risco e apoiar decisões que melhorem a segurança nas estradas.
+A solução desenvolvida na Sprint 1 consiste em um processo de preparação e auditoria dos dados de segurança viária utilizando Python e Google Colab.
 
----
+Foram analisadas diferentes bases oficiais relacionadas aos acidentes, veículos, pessoas, frota, população e mortes.
 
-## 🔑 User Stories (Backlog do MVP)
+### Atividades principais realizadas:
 
-| Rank | Prioridade | User Story | Estimativa | Sprint | Requisito do Parceiro |
-|------|------------|------------|------------|--------|-----------------------|
-| 1 | Alta | Como pesquisador de segurança viária, quero visualizar dados nacionais de frota, população, mortes e sinistros em gráficos e mapas, para identificar tendências gerais | 8 | 1 | RN.P.1, RN.P.3 |
-| 2 | Alta | Como gestor estadual de trânsito, quero acessar métricas específicas do meu estado, para comparar indicadores locais com a média nacional | 5 | 1 | RN.P.3 |
-| 3 | Alta | Como analista de dados, quero calcular mortalidade por 100 mil habitantes e sinistros por 10 mil veículos a partir de uma base consolidada e confiável | 8 | 1 | RN.P.1, RN.P.2 |
+- Levantamento das fontes de dados necessárias;
+- Organização dos arquivos de dados;
+- Importação das bases para o ambiente de tratamento;
+- Análise da estrutura dos arquivos;
+- Identificação de colunas e tipos de dados;
+- Verificação de valores nulos;
+- Verificação de registros duplicados;
+- Padronização de nomes e categorias;
+- Padronização de estados e municípios;
+- Classificação dos veículos;
+- Identificação de veículos pesados;
+- Validação dos registros de acidentes;
+- Análise da disponibilidade de latitude e longitude;
+- Identificação de inconsistências nas coordenadas;
+- Auditoria das bases utilizadas;
+- Criação de bases tratadas para utilização nas etapas seguintes;
+- Preservação dos arquivos originais.
 
----
+### Limitações conhecidas:
 
-## 📅 Sprint(s) Relacionadas
+- As diferentes fontes possuem metodologias e estruturas próprias;
+- A disponibilidade dos dados varia conforme a fonte e o período;
+- Alguns arquivos não possuem informações geográficas para todos os anos;
+- Dados de diferentes fontes não devem ser considerados equivalentes sem análise de suas metodologias;
+- Algumas inconsistências encontradas não puderam ser determinadas com precisão quanto à sua origem;
+- O tratamento realizado não altera os arquivos originais.
 
-| Sprint | Entregas Principais | Status |
-|--------|---------------------|--------|
-| 01 | Visualização Nacional, Visualização Estadual, Base consolidada e Indicadores-Chave | Concluído |
-| 02 | Filtros interativos, cruzamento PRF × DATASUS (parte 1), vídeo de entendimento do problema | Não iniciado |
-| 03 | Análise temporal, interface/navegação, responsividade, relatório, vídeo final, documentação e entrega | Não iniciado |
+## Escopo do MVP
 
----
+Na Sprint 1, o escopo foi concentrado na preparação dos dados que seriam utilizados no projeto.
 
-## 📊 Critérios de Aceitação
+### Entregas principais:
 
-- [x] A ferramenta deve permitir que o usuário visualize dados nacionais e estaduais de frota, população, mortes e sinistros em gráficos e cartões.
-- [x] O sistema deve calcular corretamente os indicadores de mortalidade por 100 mil habitantes e sinistros por 10 mil/100 mil veículos, a partir dos dados de frota, população e sinistros.
-- [x] O usuário deve conseguir comparar os indicadores do seu estado com a média nacional.
-- [x] As bases PRF, DATASUS, IBGE e SENATRAN devem estar tratadas, integradas (UF × ano) e exportadas.
-- [x] A base consolidada deve estar importada e configurada no Power BI.
+- Levantamento dos dados oficiais;
+- Organização das bases;
+- Auditoria dos arquivos;
+- Tratamento dos dados;
+- Padronização das informações;
+- Classificação dos veículos;
+- Identificação dos veículos pesados;
+- Validação de registros;
+- Análise das informações geográficas;
+- Preparação das bases para o Power BI.
 
-**Métricas coletadas:** precisão dos indicadores calculados, integridade da base consolidada (nulos, duplicidades, quantidade de registros) e correta atualização da visualização ao analisar dados nacionais e por estado.
+## Fontes de Dados
 
----
+As principais fontes utilizadas no projeto incluem:
 
-## 📈 Métricas de Avaliação
+- **Polícia Rodoviária Federal (PRF)** — acidentes e informações relacionadas aos sinistros;
+- **SENATRAN** — dados relacionados à frota de veículos;
+- **DATASUS** — informações relacionadas aos óbitos;
+- **IBGE** — informações populacionais.
 
-| Backlog de Produto | Backlog de Sprint | Alocação de Tarefas | Documentação no GitHub | Review - Apresentação | Conformidade Técnica | PACER | Total |
-|--------------------|-------------------|---------------------|------------------------|-----------------------|----------------------|-------|-------|
-| 10% | 10% | 10% | 10% | 10% | 10% | 30% | 90%* |
-| — | — | — | — | — | — | — | — |
+Os dados foram organizados considerando o período de análise definido para o projeto, principalmente entre **2015 e 2025**.
 
-\* Os 90% acima vêm do Quadro Geral de Avaliação. Os 10% restantes da nota final são avaliados individualmente, ao final do semestre, com base em "O que aprendi?" e "O que desenvolvi?" — não fazem parte desta tabela.
+## Tratamento dos Dados
 
----
+O tratamento foi realizado utilizando **Python e Google Colab**, com uso de bibliotecas de análise e manipulação de dados.
 
-## 🚀 Próximos Passos
+Durante o processo foram realizados:
 
-- Implementar os filtros interativos por tipo de veículo, região, ano e gravidade do sinistro (Sprint 2 — US 4);
-- Implementar o cruzamento de dados de saúde (DATASUS) com dados de transporte (PRF) no dashboard (Sprints 2 e 3 — US 5);
-- Produzir o vídeo de entendimento do problema do cliente (Sprint 2 — US 12);
-- Aprofundar a análise temporal dos indicadores (2015–2025) (Sprint 3 — US 7);
-- Refinar interface, navegação e responsividade do dashboard (Sprint 3 — US 8 e US 9);
-- Elaborar o relatório completo do projeto e o vídeo final de apresentação (Sprint 3 — US 11 e US 13);
-- Finalizar documentação técnica, repositório GitHub e versão final do MVP (Sprint 3 — US 10).
+- Leitura e inspeção dos arquivos;
+- Conferência das dimensões das bases;
+- Identificação das colunas;
+- Verificação dos tipos de dados;
+- Tratamento de valores nulos;
+- Padronização de categorias;
+- Padronização de estados e municípios;
+- Identificação de registros duplicados;
+- Classificação dos tipos de veículos;
+- Criação da classificação de veículos pesados;
+- Validação das informações de acidentes;
+- Auditoria das coordenadas geográficas;
+- Verificação da consistência dos dados;
+- Geração de arquivos tratados.
 
----
+Os arquivos originais foram mantidos sem alterações, sendo utilizados arquivos derivados para os tratamentos realizados.
 
-## 📂 Anexos / Evidências
+## User Stories — Sprint 1
 
-- **Base de dados:** PRF/DATATRAN (2015–2025), DATASUS, IBGE, SENATRAN — tratadas e consolidadas (CSV no Google Drive)
-- **Interface do dashboard:** Power BI — visualização nacional e estadual
-- **Apresentação (slides):** [a preencher]
-- **5W2H:** [disponível]
-- **Repositório GitHub:**
+| Rank | Prioridade | User Story | Estimativa | Sprint |
+|---:|---|---|---:|---:|
+| 1 | Alta | Como auditor de dados, quero aplicar procedimentos de limpeza em Python, para que inconsistências e dados nulos não distorçam os indicadores finais. | 8 | 1 |
+| 2 | Alta | Como gestor de trânsito, quero identificar e selecionar dados oficiais de frota, população, mortes e sinistros, para apoiar as análises de segurança viária. | 5 | 1 |
+| 3 | Alta | Como analista de políticas públicas, quero organizar os dados de 2015 a 2025 por estado e ano, para permitir análises históricas da segurança viária. | 8 | 1 |
+| 4 | Alta | Como analista de negócios, quero padronizar nomes de estados e categorias, para permitir o cruzamento entre diferentes fontes sem divergências de classificação. | 5 | 1 |
+| 5 | Alta | Como pesquisador de mobilidade, quero integrar informações de frota, população, acidentes e mortes, para permitir análises sobre a segurança viária. | 20 | 1 |
+| 6 | Alta | Como gestor de trânsito, quero visualizar indicadores básicos de acidentes, mortes e frota, para compreender o cenário geral da segurança viária. | 5 | 1 |
+
+## Entregas da Sprint 1
+
+| Entrega | Status |
+|---|---|
+| Levantamento das fontes oficiais | Concluído |
+| Organização das bases de dados | Concluído |
+| Auditoria inicial dos arquivos | Concluído |
+| Tratamento dos dados com Python | Concluído |
+| Padronização das categorias | Concluído |
+| Padronização de estados e municípios | Concluído |
+| Classificação dos veículos | Concluído |
+| Identificação dos veículos pesados | Concluído |
+| Verificação de valores nulos | Concluído |
+| Verificação de duplicidades | Concluído |
+| Validação das coordenadas geográficas | Concluído |
+| Criação das bases tratadas | Concluído |
+| Preparação dos dados para o Power BI | Concluído |
+
+## Critérios de Aceitação
+
+- Os arquivos utilizados devem ser identificados e organizados;
+- Os dados devem passar por procedimentos de validação e tratamento;
+- Os arquivos originais não devem ser alterados;
+- Os estados e municípios devem possuir nomenclaturas padronizadas;
+- As categorias de veículos devem ser organizadas;
+- Os veículos pesados devem ser identificados de acordo com a classificação definida no projeto;
+- Os valores nulos e inconsistências devem ser identificados;
+- Os registros duplicados devem ser verificados;
+- As coordenadas geográficas devem ser analisadas quanto à sua consistência;
+- As bases tratadas devem estar disponíveis para utilização nas próximas etapas;
+- Os dados devem estar estruturados de forma adequada para posterior integração no Power BI.
+
+## Métricas de Validação
+
+### Auditoria dos arquivos
+
+Foram realizadas verificações sobre os arquivos utilizados no projeto, considerando:
+
+- Estrutura das bases;
+- Quantidade de registros;
+- Quantidade de colunas;
+- Tipos de dados;
+- Valores nulos;
+- Duplicidades;
+- Categorias;
+- Coordenadas geográficas;
+- Consistência dos registros.
+
+### Validação das bases
+
+As bases foram verificadas antes de sua utilização nas etapas de integração e visualização.
+
+O processo de auditoria permitiu identificar inconsistências e preservar registros que não apresentavam evidências suficientes para exclusão.
+
+### Resultado esperado
+
+Ao final da Sprint 1, as principais bases utilizadas pelo projeto deveriam estar organizadas, tratadas e documentadas, servindo como base para a modelagem e construção do dashboard nas Sprints seguintes.
+
+## Próximos Passos
+
+- Integrar as bases tratadas;
+- Estruturar os relacionamentos entre as tabelas;
+- Criar o modelo de dados no Power BI;
+- Desenvolver os primeiros indicadores;
+- Criar gráficos e filtros;
+- Desenvolver as análises geográficas;
+- Construir o dashboard de segurança viária;
+- Validar os resultados apresentados no Power BI.
+
+## Anexos / Evidências
+
+As evidências da Sprint 1 incluem:
+
+- Arquivos de dados utilizados;
+- Scripts de tratamento desenvolvidos em Python;
+- Relatórios de auditoria;
+- Bases tratadas;
+- Registros de validação dos dados;
+- Documentação das etapas de preparação dos dados.
