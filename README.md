@@ -1,238 +1,166 @@
-# 🚛 Back_Log — Pathlog
+# PATHLOG
 
-# 📚 Aprendizado por Projeto Integrado (API)
+## Índice
 
-## 📑 Índice
-
-- [Projeto (API)](#projeto-api)
-- [Equipe](#equipe)
 - [Objetivo do Projeto](#objetivo-do-projeto)
+- [Equipe](#equipe)
+- [Objetivos do Cliente](#objetivos-do-cliente)
+- [Fontes de Dados](#fontes-de-dados)
 - [Tecnologias Utilizadas](#tecnologias-utilizadas)
+- [Tratamento dos Dados](#tratamento-dos-dados)
 - [Product Backlog](#product-backlog)
-- [Entregas da Sprint 1](#entregas-da-sprint-1)
-- [Entregas da Sprint 2](#entregas-da-sprint-2)
 - [Registro das Sprints](#registro-das-sprints)
-- [Situação Atual](#situação-atual)
+- [Principais Resultados](#principais-resultados)
+- [Competências Desenvolvidas](#competências-desenvolvidas)
 
----
+## Objetivo do Projeto
 
-# 🚀 Projeto (API)
+O **PATHLOG** é um projeto de análise da segurança viária nas rodovias brasileiras, com foco em acidentes envolvendo veículos pesados.
 
- Aprendizagem E Projetos Integrados, na Metodologia API para ensino-aprendizado focado no desenvolvimento de competências e fundamentado nos pilares de aprendizado com problemas reais (RPBL), validação externa e mentalidade ágil.
+O projeto utiliza dados oficiais de acidentes, pessoas, veículos, frota, população e mortes, organizados principalmente entre **2015 e 2025**.
 
-O projeto utiliza estratégias para entender o problema, conceber uma solução viável, desenvolver e implementar o MVP, seguido de sua operação (CDIO).
+Os dados foram tratados e padronizados utilizando **Python e Google Colab** e posteriormente integrados ao **Power BI** para construção de indicadores, gráficos, filtros e mapas interativos.
 
-Os resultados dos projetos devem obedecer ao Aviso Legal disponível no site da Fatec SJC, com definição das datas do kickoff e das Sprints.
+O projeto busca identificar padrões, regiões críticas e fatores relacionados aos acidentes, permitindo uma análise mais direcionada da segurança viária.
 
-## 🚛 Pathlog — Análise de Acidentes com Veículos Pesados nas Estradas Brasileiras
+## Equipe
 
-O Pathlog tem como objetivo organizar, tratar, integrar e visualizar dados relacionados à segurança viária no Brasil, com foco na análise de acidentes envolvendo veículos pesados.
-
-A solução utiliza dados públicos para desenvolver indicadores e visualizações que permitam analisar acidentes, mortes, feridos, frota de veículos e população, facilitando a identificação de padrões geográficos e temporais.
-
----
-
-# 👥 Equipe
-
-| Função | Nome | LinkedIn & GitHub |
-|---|---|---|
-| Product Owner | Arthur Medeiro | GitHub |
-| Scrum Master | Gustavo Oliveira | GitHub |
-| Team Member | Gustavo Nilfran | GitHub |
-| Team Member | Pedro Henrique | GitHub |
-
-**Orientadores:** Prof. Bastos e Coordenador Marcus Nascimento.
-
----
-
-# 🎯 Objetivo do Projeto
-
-O projeto **Pathlog — Análise de Acidentes com Veículos Pesados nas Estradas Brasileiras** busca desenvolver uma solução de Business Intelligence capaz de transformar bases públicas de dados em informações úteis para a análise da segurança viária.
-
-A solução permite trabalhar com informações sobre:
-
-- 🚛 Acidentes envolvendo veículos pesados;
-- 🚑 Mortes e feridos registrados em acidentes;
-- 🚗 Frota de veículos por unidade federativa;
-- 👥 População por estado e ano;
-- 🗺️ Distribuição geográfica dos acidentes;
-- 📊 Indicadores de segurança viária;
-- 📈 Evolução dos registros ao longo dos anos.
-
-O projeto está sendo desenvolvido em etapas, com entregas organizadas em três Sprints. A primeira etapa concentrou-se no tratamento e na integração dos dados e na criação da primeira versão do dashboard. A segunda busca ampliar as possibilidades de análise, implementar filtros e comparar informações provenientes de diferentes fontes.
-
----
-
-# 🛠️ Tecnologias Utilizadas
-
-- 🐍 **Python:** tratamento, limpeza, classificação e integração dos dados.
-- 📓 **Google Colab:** execução dos códigos de processamento e análise.
-- 📊 **Microsoft Power BI:** criação do dashboard, indicadores e visualizações interativas.
-- 📈 **R:** apoio ao processamento e à análise dos dados.
-- 🐙 **GitHub:** versionamento de arquivos, documentação e acompanhamento das entregas.
-- 📝 **Microsoft Office 365:** elaboração de documentos e apresentações.
-- 🎨 **Canva:** criação de materiais visuais e de apresentação.
-
----
-
-# 📋 Product Backlog
-
-| Rank | Prioridade | User Story | Estimativa (Story Points) | Sprint | Status | Requisito do Parceiro |
-|---:|---|---|---:|---:|---|---|
-| 1 | Alta | **Visualização Nacional** — Como pesquisador de segurança viária, quero visualizar dados nacionais de frota, população, mortes e sinistros em gráficos e mapas, para identificar tendências gerais. | 8 | 1 | Concluído | RN.P.1, RN.P.3 |
-| 2 | Alta | **Visualização Estadual** — Como gestor estadual de trânsito, quero acessar métricas específicas do meu estado, para comparar indicadores locais com a média nacional. | 5 | 1 | Concluído | RN.P.3 |
-| 3 | Alta | **Indicadores-Chave** — Como analista de dados, quero calcular mortalidade por 100 mil habitantes e sinistros por 10 mil veículos, para comparar indicadores de segurança viária. | 8 | 1 | Concluído | RN.P.1, RN.P.2 |
-| 4 | Alta | **Filtros Interativos** — Como usuário da plataforma, quero aplicar filtros por tipo de veículo, região, ano e gravidade do sinistro, para explorar os dados de acordo com meus critérios. | 13 | 2 | Em andamento | RN.P.3, RN.P.5 |
-| 5 | Média | **Filtro Cruzado Saúde/Transporte** — Como pesquisador acadêmico, quero cruzar dados de saúde do DATASUS com dados de acidentes da PRF, para ampliar a análise da mortalidade no trânsito. | 20 | 2 | Em andamento | RN.P.1, RN.P.2 |
-| 6 | Média | **Análise de Padrões de Descanso** — Como especialista em logística, quero visualizar a distância entre pontos de parada de descanso e locais de sinistros, para investigar possíveis riscos relacionados à fadiga. | 13 | 2 | Não iniciado | RN.P.2 |
-| 7 | Média | **Evolução Temporal** — Como formulador de políticas públicas, quero analisar a evolução dos indicadores de segurança viária entre 2015 e 2025, para identificar tendências. | 8 | 3 | Não iniciado | RN.P.1, RN.P.3 |
-| 8 | Baixa | **Interface Intuitiva** — Como usuário final, quero acessar informações com poucos cliques, para facilitar a navegação e reduzir o tempo de análise. | 5 | 3 | Não iniciado | RN.P.5 |
-| 9 | Baixa | **Responsividade** — Como gestor em campo, quero acessar o dashboard em dispositivos móveis, para consultar os indicadores de forma prática. | 8 | 3 | Não iniciado | RN.P.6 |
-| 10 | Baixa | **Documentação Técnica** — Como desenvolvedor, quero ter scripts de limpeza e modelagem documentados em Python, para garantir reprodutibilidade e transparência. | 3 | 3 | Não iniciado | RN.P.2, RN.P.4 |
-| 11 | Alta | **Apresentação do Problema** — Como parceiro do projeto, quero conhecer o problema identificado e a necessidade que motivou o Pathlog, para compreender a relevância da solução proposta. | 3 | 2 | Em andamento | Apresentação do problema e da proposta de solução |
-
-> **Observação:** os status representam o planejamento registrado para o projeto e devem ser atualizados conforme as atividades forem concluídas. As estimativas originais do backlog foram preservadas; a nova história de apresentação foi acrescentada separadamente.
-
----
-
-# 📦 Entregas da Sprint 1
-
-Durante a Sprint 1, foram realizadas as principais atividades de preparação dos dados e desenvolvimento da primeira versão da solução.
-
-| Atividade | Status |
+| Função | Nome |
 |---|---|
-| Tratamento das bases PRF/DATATRAN | ✅ Concluído |
-| Organização dos dados de 2015 a 2025 | ✅ Concluído |
-| Padronização dos registros de acidentes | ✅ Concluído |
-| Classificação dos tipos de veículos | ✅ Concluído |
-| Preparação da base de veículos pesados | ✅ Concluído |
-| Tratamento dos dados do DATASUS | ✅ Concluído |
-| Tratamento dos dados populacionais do IBGE | ✅ Concluído |
-| Tratamento dos dados de frota do SENATRAN | ✅ Concluído |
-| Integração das bases por UF e ano | ✅ Concluído |
-| Criação dos indicadores principais | ✅ Concluído |
-| Validação das bases | ✅ Concluído |
-| Preparação da base consolidada para o Power BI | ✅ Concluído |
-| Desenvolvimento da primeira versão do dashboard | ✅ Concluído |
+| Scrum Master | Gustavo de Oliveira |
+| Membro | Gustavo Nilfran |
+| Product Owner | Arthur Medeiros |
+| Membro | Pedro Henrique |
 
-### 📊 Resultado da Sprint 1
+**Orientadores:** Prof. Bastos e Coordenador Marcus Nascimento
 
-A integração foi estruturada principalmente pela combinação de unidade federativa (UF) e ano, considerando 27 unidades federativas ao longo de 11 anos.
+## Objetivos do Cliente
 
-**27 UFs × 11 anos = 297 registros**
+Os objetivos e necessidades definidos para o projeto foram utilizados como base para o desenvolvimento das análises e do painel no Power BI.
 
-A base consolidada reúne informações para analisar acidentes, mortes, população e frota, servindo como estrutura para as funcionalidades das próximas Sprints.
+### Análise dos dados de segurança viária
 
----
+- Analisar acidentes envolvendo veículos pesados;
+- Identificar os principais tipos de veículos envolvidos nos acidentes;
+- Analisar a quantidade de pessoas envolvidas nos sinistros;
+- Identificar a distribuição dos acidentes por estado, município e região;
+- Avaliar os períodos e horários de maior ocorrência;
+- Analisar as condições relacionadas aos acidentes, como clima e causas.
 
-# 🚧 Entregas da Sprint 2
+### Análise geográfica
 
-A Sprint 2 tem como foco aprimorar o dashboard e ampliar as possibilidades de análise dos acidentes envolvendo veículos pesados.
+- Identificar os locais com maior concentração de sinistros;
+- Utilizar latitude e longitude dos acidentes para representar os eventos no mapa;
+- Identificar regiões e pontos com maior ocorrência de acidentes envolvendo veículos pesados;
+- Permitir a análise geográfica por estado e município.
 
-| Atividade | Descrição | Status |
-|---|---|---|
-| 🔎 Filtros interativos | Implementar filtros por ano, região, tipo de veículo e gravidade, conforme a disponibilidade dos dados. | Concluído ✅|
-| 📊 Comparação PRF × DATASUS | Desenvolver visualizações para analisar os registros da PRF e os óbitos por acidentes de transporte do DATASUS. | Concluído ✅ |
-| 🧪 Validação das fontes | Verificar a consistência dos dados e documentar diferenças de abrangência e metodologia. |concluído ✅ |
-| 🎥 Vídeo de apresentação | Apresentar o problema, a necessidade do parceiro e a proposta de solução do Pathlog. | concluído ✅ |
-| 📝 Documentação no GitHub | Registrar as alterações, as funcionalidades desenvolvidas e os resultados da Sprint. | Concluido ✅ |
+### Indicadores de segurança viária
 
-## 🔎 Filtros Interativos
+- Comparar quantidade de acidentes e mortes;
+- Relacionar acidentes com o tamanho da frota;
+- Relacionar mortes com a população;
+- Analisar indicadores de mortalidade;
+- Comparar os resultados entre estados e regiões;
+- Identificar diferenças entre o cenário nacional e os cenários estaduais.
 
-A implementação dos filtros deverá permitir que o usuário explore os dados de acordo com diferentes critérios, facilitando a análise dos acidentes.
+### Visualização e consulta
 
-**Critérios previstos:**
+- Desenvolver um painel interativo no Power BI;
+- Criar filtros por ano, estado, região e outras características dos acidentes;
+- Apresentar indicadores através de cartões, gráficos e mapas;
+- Facilitar a identificação de padrões e pontos críticos;
+- Organizar as informações de forma clara para apoiar a interpretação dos dados.
 
-- [✅ ] Selecionar o ano analisado.
-- [✅] Filtrar os dados por região e unidade federativa, quando aplicável.
-- [✅ ] Selecionar o tipo de veículo.
-- [✅ ] Filtrar por gravidade, conforme os campos disponíveis.
-- [✅ ] Atualizar gráficos e indicadores de acordo com as seleções realizadas.
+## Fontes de Dados
 
-## 📊 Comparação entre PRF e DATASUS
+O projeto utiliza dados provenientes de fontes oficiais, incluindo informações relacionadas a:
 
-A comparação busca ampliar a análise da mortalidade no trânsito por meio de informações provenientes de diferentes fontes públicas.
+- **Polícia Rodoviária Federal (PRF)**
+- **SENATRAN**
+- **DATASUS**
+- **IBGE**
 
-**Critérios previstos:**
+Os dados foram organizados para permitir análises entre **2015 e 2025**, respeitando as diferenças de cobertura e características de cada fonte.
 
-- [✅ ] Organizar os dados por ano e unidade federativa.
-- [✅ ] Apresentar visualizações comparativas.
-- [✅ ] Identificar as diferenças entre as fontes.
-- [✅ ] Informar a origem dos dados utilizados.
-- [✅ ] Documentar as limitações da comparação.
+## Tecnologias Utilizadas
 
-> ⚠️ **Importante:** os dados da PRF se referem a acidentes registrados em rodovias federais, enquanto o DATASUS contempla óbitos por acidentes de transporte registrados no sistema de saúde. As duas bases possuem abrangências diferentes e não devem ser tratadas como medidas diretamente equivalentes.
+- Python
+- Google Colab
+- Power BI
+- Microsoft Excel
+- GitHub
+- Jira Software
 
-## 🎥 Vídeo de Apresentação
+## Tratamento dos Dados
 
-A produção do vídeo deverá apresentar:
+O tratamento dos dados foi realizado principalmente em **Python utilizando Google Colab**.
 
-- [✅ ] O problema dos acidentes envolvendo veículos pesados.
-- [✅ ] A necessidade identificada pelo parceiro.
-- [✅ ] Os objetivos do Pathlog.
-- [✅ ] A solução proposta pelo projeto.
-- [✅ ] A contribuição esperada do dashboard.
+Foram realizadas atividades de:
 
----
+- Organização dos arquivos;
+- Padronização de colunas e categorias;
+- Tratamento de dados nulos;
+- Validação de registros;
+- Padronização de estados e municípios;
+- Classificação dos veículos;
+- Integração entre diferentes fontes;
+- Criação de bases específicas para utilização no Power BI;
+- Auditoria dos dados para identificação de inconsistências.
 
-# 🗓️ Registro das Sprints
+Os arquivos originais foram preservados e os tratamentos realizados em bases derivadas, evitando alterações nos dados de origem.
 
-| Sprint | Previsão | Status | Principais Entregas |
+## Product Backlog
+
+| Rank | Prioridade | User Story | Estimativa | Sprint |
+|---:|---|---|---:|---:|
+| 1 | Alta | Como analista, quero tratar e validar os dados de acidentes para evitar que inconsistências prejudiquem as análises. | 8 | 1 |
+| 2 | Alta | Como gestor de trânsito, quero integrar dados oficiais de acidentes, veículos, população, frota e mortes para analisar a segurança viária. | 8 | 1 |
+| 3 | Alta | Como analista, quero organizar os dados de 2015 a 2025 por estado e ano para possibilitar comparações históricas. | 8 | 1 |
+| 4 | Alta | Como analista, quero padronizar estados, municípios e categorias para permitir o cruzamento correto entre diferentes fontes. | 5 | 1 |
+| 5 | Alta | Como analista de segurança viária, quero identificar os acidentes envolvendo veículos pesados para direcionar a análise ao problema principal do projeto. | 8 | 1 |
+| 6 | Alta | Como gestor, quero visualizar indicadores de acidentes, mortes, pessoas e veículos para compreender o cenário geral. | 5 | 1 |
+| 7 | Alta | Como desenvolvedor de BI, quero estruturar os relacionamentos entre as tabelas no Power BI para permitir análises integradas. | 8 | 2 |
+| 8 | Alta | Como gestor público, quero visualizar uma visão geral dos indicadores de segurança viária para apoiar a tomada de decisões. | 8 | 2 |
+| 9 | Alta | Como usuário, quero visualizar os acidentes em um mapa para identificar regiões com maior concentração de sinistros. | 8 | 2 |
+| 10 | Alta | Como gestor, quero comparar os indicadores entre os estados para identificar diferenças e regiões prioritárias. | 5 | 2 |
+| 11 | Alta | Como usuário, quero aplicar filtros por estado, região e ano para consultar diferentes cenários. | 5 | 2 |
+| 12 | Média | Como gestor, quero comparar os indicadores do meu estado com outros estados e com a média nacional. | 5 | 2 |
+| 13 | Alta | Como planejador de logística, quero analisar a relação entre veículos pesados e acidentes para identificar padrões relacionados ao transporte de cargas. | 8 | 3 |
+| 14 | Média | Como gestor regional, quero comparar os indicadores das regiões brasileiras para identificar desigualdades regionais. | 5 | 3 |
+| 15 | Alta | Como responsável pela fiscalização, quero visualizar a concentração de acidentes envolvendo veículos pesados para identificar pontos críticos. | 8 | 3 |
+| 16 | Média | Como gestor de infraestrutura, quero analisar a localização dos sinistros para apoiar a identificação de áreas que necessitam de atenção. | 8 | 3 |
+| 17 | Alta | Como tomador de decisão, quero transformar os principais problemas encontrados em recomendações para apoiar ações de segurança viária. | 5 | 3 |
+| 18 | Alta | Como responsável pelo projeto, quero validar os cálculos, filtros e navegação do Power BI para garantir a confiabilidade do painel. | 5 | 3 |
+| 19 | Média | Como usuário, quero uma interface organizada e intuitiva para facilitar a interpretação dos indicadores. | 5 | 3 |
+| 20 | Alta | Como responsável pelo projeto, quero documentar os tratamentos, análises e estrutura do projeto para facilitar sua compreensão e manutenção. | 5 | 3 |
+
+## Registro das Sprints
+
+| Sprint | Previsão | Status | Principais atividades |
 |---|---|---|---|
-| Sprint 01 | 01/10/2026 | Concluída / em finalização | Tratamento das bases PRF, DATASUS, IBGE e SENATRAN; integração dos dados; criação de indicadores; validação; primeira versão do Power BI. |
-| Sprint 02 | 29/10/2026 | Em andamento | Filtros interativos; comparação PRF × DATASUS; validação das fontes; vídeo de apresentação do problema. |
-| Sprint 03 | 26/11/2026 | Não iniciado | Evolução temporal aprofundada; aprimoramento da interface; responsividade; documentação técnica e finalização do MVP. |
-| Feira de Soluções | 03/12/2026 | Não iniciado | Apresentação final do projeto e demonstração da solução. |
+| Sprint 01 | 30/09/2026 | Concluída | Levantamento, tratamento, padronização e organização dos dados |
+| Sprint 02 | 28/10/2026 | Concluída | Integração das bases e desenvolvimento das análises no Power BI |
+| Sprint 03 | 27/11/2026 | Concluída | Refinamento do BI, mapas, indicadores, filtros e validações |
+| Feira de Soluções | 03/12/2026 | A fazer | Apresentação do projeto |
 
----
+## Principais Resultados
 
-# 📍 Situação Atual
+Ao longo do desenvolvimento, o projeto resultou em uma estrutura de dados preparada para análise no Power BI, contemplando informações de acidentes, pessoas, veículos, frota, população e mortes.
 
-## ✅ Sprint 1
+Também foram desenvolvidas análises voltadas especificamente para os acidentes envolvendo veículos pesados, permitindo observar sua distribuição por estado, município, período, localização e características dos sinistros.
 
-A Sprint 1 encontra-se concluída / em finalização, com as bases de dados tratadas e organizadas e a primeira versão do dashboard desenvolvida.
+O Power BI foi utilizado como ambiente principal de visualização dos resultados, com indicadores, gráficos, filtros e mapas para facilitar a análise dos dados.
 
-As principais fontes utilizadas foram:
+## Competências Desenvolvidas
 
-- PRF / DATATRAN;
-- DATASUS;
-- IBGE;
-- SENATRAN.
-
-A integração foi estruturada principalmente por **UF + ano**, resultando em 297 registros correspondentes a 27 unidades federativas e 11 anos.
-
-O resultado dessa etapa é uma base consolidada que permite analisar indicadores relacionados a acidentes, mortes, população e frota de veículos.
-
-## 🚧 Sprint 2
-
-A Sprint 2 está planejada para ampliar as funcionalidades do dashboard e tornar a exploração dos dados mais flexível.
-
-As principais frentes desta etapa são:
-
-- Implementação de filtros interativos;
-- Comparação entre os dados da PRF e do DATASUS;
-- Validação das informações e documentação das limitações;
-- Produção de vídeo sobre o problema e a necessidade do parceiro.
-
-A comparação entre as fontes exige atenção às diferenças de abrangência e metodologia, principalmente porque os registros de acidentes da PRF não correspondem diretamente ao conjunto de óbitos registrados pelo DATASUS.
-
-## 🔜 Próximas Etapas
-
-Na Sprint 3, o projeto deverá avançar para:
-
-- 📈 Análise da evolução temporal dos indicadores;
-- 🖥️ Aprimoramento da interface e da navegação;
-- 📱 Melhorias de responsividade;
-- 🧪 Validação final dos dados e indicadores;
-- 📝 Organização da documentação técnica;
-- 🎤 Preparação da apresentação para a Feira de Soluções.
-
----
-
-## 🚛 PATHLOG
-
-**Análise de Acidentes com Veículos Pesados nas Estradas Brasileiras**
-
-*Dados para compreender os acidentes. Informação para apoiar a segurança viária.*
-
-**2026 — Fatec São José dos Campos**
+- Tratamento e análise de dados com Python;
+- Utilização do Google Colab;
+- Integração de diferentes fontes de dados;
+- Modelagem de dados no Power BI;
+- Criação de medidas e indicadores com DAX;
+- Criação de mapas e visualizações interativas;
+- Análise exploratória de dados;
+- Validação e auditoria de bases;
+- Organização e versionamento de projetos no GitHub;
+- Aplicação de metodologias ágeis;
+- Trabalho em equipe e divisão de responsabilidades.
